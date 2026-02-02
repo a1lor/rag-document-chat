@@ -1,0 +1,19 @@
+# Core RAG dependencies
+langchain>=0.2.0
+langchain-community>=0.2.0
+
+# Local LLM via Ollama
+ollama>=0.1.8
+
+# Free embeddings (no API key required)
+sentence-transformers>=2.7.0
+torch>=2.0.0
+
+# Vector store
+chromadb>=0.5.0
+
+# PDF parsing
+PyMuPDF>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
